@@ -115,8 +115,6 @@ export default function TransactionForm() {
               <option value="">Select Gender</option>
               <option value="M">Male</option>
               <option value="F">Female</option>
-              <option value="E">Enterprise</option>
-              <option value="U">Unknown</option>
             </select>
           </div>
 
@@ -161,15 +159,19 @@ export default function TransactionForm() {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">Transaction Type</label>
-            <input
-              type="text"
+            <select
               name="category"
               value={formData.category}
               onChange={handleChange}
               required
               className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
-              placeholder="e.g. transportation"
-            />
+            >
+              <option value="">Select Type</option>
+              <option value="Savings">Savings</option>
+              <option value="Current Account">Current Account</option>
+              <option value="School Banking">School Banking</option>
+              <option value="TDS">TDS</option>
+            </select>
           </div>
 
           <div>
